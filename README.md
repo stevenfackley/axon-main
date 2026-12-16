@@ -263,13 +263,13 @@ See [SECURITY.md](SECURITY.md) for vulnerability disclosure policy.
 ### v1.1 — Visual Engine *(Month 2)*
 - [x] `LttbDownsampler` (Largest Triangle Three Buckets)
 - [x] `SkiaTelemetryChart` with SKSL stress-zone shader
-- [ ] Dashboard ViewModel with live data binding
+- [x] Dashboard ViewModel with live data binding
 - [ ] Deep-Time zoom controls (10-year → 1-second granularity)
 
 ### v1.2 — Sovereign Intelligence *(Month 3)*
 - [x] `LocalInferenceService` (ML.NET + ONNX)
-- [ ] Anomaly detection for resting HR / respiratory rate spikes
-- [ ] 24-hour recovery score forecasting
+- [x] Anomaly detection for heart rate / HRV spikes
+- [x] Recovery score forecasting (7-day horizon)
 - [ ] Correlation drag-and-drop Lab UI
 
 ### v1.3 — Wearable Drivers *(Month 3-4)*
