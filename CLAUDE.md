@@ -12,7 +12,7 @@ Biometric ingestion + analysis platform. Local-first; no cloud.
 
 ## Architecture patterns
 - **Hexagonal architecture** — strictly separate `Domain`, `Infrastructure`, `UI`
-- **Repository decorators** — mandatory `AuditDecorator` and `EncryptionDecorator`
+- **Repository decorators** — mandatory `AuditLoggingDecorator` and `EncryptionDecorator`
 - **Outbox pattern** — all remote syncs (gRPC) go through the `SyncOutbox` table
 - **ACS normalization** — map all external vendor data to the `BiometricEvent` schema
 

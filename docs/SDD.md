@@ -61,7 +61,7 @@ To maintain a robust offline-first experience, Axon uses the **Transactional Out
 Axon performs all inference on-device to maintain 100% privacy.
 
 * **Anomaly Detection:** Implements `IidSpikeEstimator` to flag unusual biometric spikes (e.g., elevated resting heart rate) that may indicate illness or overtraining.
-* **Forecasting:** Uses `TimeSeries` catalogs to predict recovery scores for the upcoming 24-hour window based on previous cycles.
+* **Forecasting:** Uses ML.NET SSA forecasting (`ForecastBySsa`) to predict a daily recovery (readiness) score for the next 7 days from sleep-efficiency and strain history; it needs at least 15 days of history.
 
 ### 3.2 GPU Rendering (SkiaSharp)
 
