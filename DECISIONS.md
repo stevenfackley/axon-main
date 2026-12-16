@@ -56,3 +56,12 @@ Dependabot #59 held. SkiaSharp 4 is a major: assembly/native-asset repackaging, 
 - The models run in the shipped desktop build.
 - The publish folder is about 320 MB (282 files, about 110 MB of it native debug symbols from the SkiaSharp and HarfBuzz packages), and start-up includes the JIT work that ReadyToRun does not cover.
 - No C++ build tools are needed to publish the desktop app.
+
+## 2026-12-16 — coverlet.collector 6.0.4 → 10.1.1 (major, test-only)
+
+**Status:** accepted (awareness only; Dependabot #133)
+**Context:** `coverlet.collector` is a test-only data collector in `tests/Axon.Tests`; it ships in no product binary. 8.0.0 raised the minimum runtime to .NET 8; 10.0.0 added .NET 10 support. The repo is on net10.0 with SDK 10.0.100.
+**Decision:** Take the bump. The shared `ci-dotnet.yml` runs `dotnet test --collect:"XPlat Code Coverage"` and the #133 run produced `coverage.cobertura.xml` with 10.1.1.
+**Consequences:**
+- Coverage output format is still Cobertura; nothing consumes it beyond the CI artifact.
+- No runtime, AOT or shipped-code impact.
